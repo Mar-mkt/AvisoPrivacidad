@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviso de Privacidad — Fusion Studio MX</title>
+  <style>
+    :root {
+      --azul: #1A4F8A;
+      --azul-claro: #EBF3FB;
+      --rojo: #C0392B;
+      --gris: #F5F5F5;
+      --texto: #2c3e50;
+      --borde: #CCCCCC;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 15px;
+      color: var(--texto);
+      background: #f0f4f8;
+      line-height: 1.7;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background: var(--azul);
+      color: #fff;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--azul) 0%, #1565C0 100%);
+      color: #fff;
+      text-align: center;
+      padding: 56px 24px 48px;
+    }
+    .hero .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      padding: 5px 18px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    .hero .sub {
+      font-size: 1.05rem;
+      opacity: 0.88;
+      margin-bottom: 6px;
+    }
+    .hero .studio {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #FFD54F;
+      margin-bottom: 6px;
+    }
+    .hero .meta {
+      font-size: 0.85rem;
+      opacity: 0.7;
+    }
+
+    /* MARCO LEGAL */
+    .marco {
+      background: var(--azul-claro);
+      border-left: 5px solid var(--azul);
+      margin: 0;
+      padding: 20px 28px;
+      font-size: 0.92rem;
+    }
+    .marco strong { color: var(--azul); }
+
+    /* WRAPPER */
+    .wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    /* SECTION */
+    .section { margin-bottom: 36px; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .section-num {
+      background: var(--azul);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      min-width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 14px;
+      flex-shrink: 0;
+    }
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--azul);
+      border-bottom: 2px solid var(--azul-claro);
+      padding-bottom: 4px;
+      flex: 1;
+    }
+
+    p { margin-bottom: 10px; text-align: justify; }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+    ul li { margin-bottom: 6px; }
+
+    /* TABLA */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 0.88rem;
+    }
+    th {
+      background: var(--azul);
+      color: #fff;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #ddd;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: var(--azul-claro); }
+    tr:hover td { background: #d4e8f8; }
+
+    /* INFO BOX */
+    .info-box {
+      background: var(--azul-claro);
+      border-left: 4px solid var(--azul);
+      border-radius: 4px;
+      padding: 16px 20px;
+      margin: 12px 0;
+    }
+    .info-box .ib-title {
+      font-weight: 700;
+      color: var(--azul);
+      margin-bottom: 6px;
+    }
+    .info-box p { margin: 0; font-size: 0.92rem; }
+
+    .alert-box {
+      background: #FFF3E0;
+      border-left: 4px solid var(--rojo);
+      border-radius: 4px;
+      padding: 16px 20px;
+      margin: 12px 0;
+    }
+    .alert-box .ab-title {
+      font-weight: 700;
+      color: var(--rojo);
+      margin-bottom: 6px;
+    }
+    .alert-box p { margin: 0; font-size: 0.92rem; }
+
+    .success-box {
+      background: #E8F5E9;
+      border-left: 4px solid #2E7D32;
+      border-radius: 4px;
+      padding: 16px 20px;
+      margin: 12px 0;
+    }
+    .success-box .sb-title {
+      font-weight: 700;
+      color: #2E7D32;
+      margin-bottom: 6px;
+    }
+    .success-box p { margin: 0; font-size: 0.92rem; }
+
+    /* ARCO GRID */
+    .arco-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .arco-card {
+      border: 2px solid var(--azul);
+      border-radius: 8px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .arco-card .arco-letter {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--azul);
+      line-height: 1;
+    }
+    .arco-card .arco-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--azul);
+      margin: 4px 0 6px;
+    }
+    .arco-card .arco-desc {
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+    /* CONSENTIMIENTO */
+    .consent-banner {
+      background: var(--azul);
+      color: #fff;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 14px 0;
+    }
+    .consent-banner h3 { margin-bottom: 8px; font-size: 1rem; }
+    .consent-banner p { margin: 0; font-size: 0.9rem; opacity: 0.9; text-align: left; }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, var(--azul), #1565C0);
+      border-radius: 10px;
+      color: #fff;
+      text-align: center;
+      padding: 36px 24px;
+      margin-top: 40px;
+    }
+    .cta-section h2 { font-size: 1.3rem; margin-bottom: 10px; }
+    .cta-section p { font-size: 0.92rem; opacity: 0.88; margin-bottom: 20px; }
+    .btn-primary {
+      display: inline-block;
+      background: #FFD54F;
+      color: #1A4F8A;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 13px 32px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: #FFCA28; }
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid rgba(255,255,255,0.7);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 11px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-left: 12px;
+      transition: all 0.2s;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.15); }
+
+    /* FOOTER */
+    footer {
+      background: #1a1a2e;
+      color: #aaa;
+      text-align: center;
+      padding: 24px;
+      font-size: 0.82rem;
+    }
+    footer strong { color: #fff; }
+
+    /* CHIP */
+    .chip {
+      display: inline-block;
+      background: #e3f2fd;
+      color: var(--azul);
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      margin-left: 8px;
+    }
+    .chip.red { background: #fce4ec; color: var(--rojo); }
+    .chip.green { background: #e8f5e9; color: #2E7D32; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.7rem; }
+      .arco-grid { grid-template-columns: repeat(2, 1fr); }
+      .btn-outline { margin: 10px 0 0; display: block; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  LFPDPPP · DOF 20-Mar-2025 · Última reforma 14-Nov-2025 &nbsp;|&nbsp; Aviso Versión 1.0
+</div>
+
+<div class="hero">
+  <div class="badge">Aviso de Privacidad</div>
+  <h1>Fusion Studio MX</h1>
+  <p class="sub">Encuesta Estructurada — Investigación Estratégica de Mercados</p>
+  <p class="studio">🚴 Indoor Cycling Boutique · Pachuca de Soto, Hidalgo</p>
+  <p class="meta">Licenciatura en Mercadotecnia · Versión 1.0 · Marzo 2026</p>
+</div>
+
+<div class="marco">
+  <strong>Marco jurídico:</strong> Este aviso se emite en cumplimiento de la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong>, publicada en el DOF el 20 de marzo de 2025, última reforma 14 de noviembre de 2025, Arts. 1, 5, 6, 14, 15 y 16.
+</div>
+
+<div class="wrapper">
+
+  <!-- SECCIÓN 1 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div class="section-title">¿Quién es el responsable del tratamiento?</div>
+    </div>
+    <p>El responsable del tratamiento de los datos personales recabados a través de esta encuesta es el <strong>equipo de investigación de la Licenciatura en Mercadotecnia</strong> que desarrolla el proyecto "Investigación Estratégica de Mercados — Fusion Studio MX".</p>
+    <table>
+      <tr><th>Campo</th><th>Información</th></tr>
+      <tr><td><strong>Nombre del estudio</strong></td><td>Investigación Estratégica de Mercados — Fusion Studio MX</td></tr>
+      <tr><td><strong>Responsable</strong></td><td>Equipo de investigación — Licenciatura en Mercadotecnia</td></tr>
+      <tr><td><strong>Ubicación del estudio</strong></td><td>Plaza La Valentina, 42080, Blvrd Luis Donaldo Colosio 2007-Local 18, Fracción II, Ex Hacienda Coscotitlán, 42084 Pachuca de Soto, Hgo.</td></tr>
+      <tr><td><strong>Fecha de elaboración</strong></td><td>Marzo 2026</td></tr>
+
+    </table>
+  </div>
+
+  <!-- SECCIÓN 2 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div class="section-title">¿Qué datos personales recabamos?</div>
+    </div>
+    <p>Se recabarán <strong>exclusivamente datos no sensibles</strong>, conforme al Art. 3 fracción V de la LFPDPPP:</p>
+    <ul>
+      <li><strong>Datos de segmentación:</strong> rango de edad (sin fecha exacta), género (opcional), perfil de relación con el estudio, frecuencia de asistencia.</li>
+      <li><strong>Datos de opinión y percepción:</strong> valoraciones sobre imagen digital en Instagram y experiencia real en el estudio (escalas Likert y diferencial semántico).</li>
+      <li><strong>Datos de comportamiento digital:</strong> tipo de interacciones con la cuenta de Instagram de Fusion Studio MX.</li>
+      <li><strong>Datos de decisión y lealtad:</strong> factores de influencia en la asistencia, Net Promoter Score (NPS), disposición a recomendar.</li>
+      <li><strong>Datos cualitativos:</strong> respuestas abiertas sobre atributos valorados, brechas percibidas y sugerencias de mejora.</li>
+      <li><strong>Datos de hábitos digitales:</strong> rango de gasto mensual aceptable y canales digitales utilizados.</li>
+    </ul>
+    <div class="success-box">
+      <div class="sb-title">✅ Sin datos personales sensibles</div>
+      <p>Esta encuesta NO recaba datos personales sensibles (Art. 8 LFPDPPP): no se solicita origen racial, estado de salud, información genética, creencias religiosas, opiniones políticas ni preferencia sexual. El género es completamente opcional.</p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 3 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div class="section-title">¿Para qué finalidades utilizamos sus datos?</div>
+    </div>
+    <p>Los datos se utilizarán <strong>exclusivamente para las siguientes finalidades académicas</strong>:</p>
+    <table>
+      <tr><th>Finalidad</th><th>Descripción</th><th>Requiere consentimiento</th></tr>
+      <tr>
+        <td><strong>Índice de Coherencia de Marca (ICM)</strong></td>
+        <td>Medir la brecha entre imagen digital percibida en Instagram y experiencia real en el estudio</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+      <tr>
+        <td><strong>Influencia de Instagram</strong></td>
+        <td>Analizar el papel de Instagram en el proceso de decisión del consumidor</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+      <tr>
+        <td><strong>Posicionamiento competitivo</strong></td>
+        <td>Evaluar la percepción de Fusion Studio vs. StudioBeat, Topcycle, Dröp Cycling</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+      <tr>
+        <td><strong>Net Promoter Score (NPS)</strong></td>
+        <td>Calcular la probabilidad de recomendación y su correlación con el ICM</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+      <tr>
+        <td><strong>Análisis cualitativo estratégico</strong></td>
+        <td>Identificar brechas narrativas y oportunidades de mejora digital</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+      <tr>
+        <td><strong>Segmentación de mercado</strong></td>
+        <td>Clasificar respuestas por perfil sociodemográfico y de consumo</td>
+        <td><span class="chip green">Tácito</span></td>
+      </tr>
+    </table>
+    <div class="alert-box">
+      <div class="ab-title">⚠️ Uso exclusivamente académico</div>
+      <p>Ninguno de los datos recabados será utilizado con fines comerciales, publicitarios ni cedido a Fusion Studio MX en forma identificable. Los resultados se presentarán únicamente de forma agregada y anónima.</p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 4 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <div class="section-title">Transferencias de datos personales</div>
+    </div>
+    <div class="info-box">
+      <div class="ib-title">🔒 Sin transferencias a terceros</div>
+      <p>Los datos recabados <strong>NO serán transferidos, vendidos, cedidos ni compartidos</strong> con personas físicas o morales distintas al equipo de investigación, salvo que sea requerido por mandato de autoridad competente debidamente fundado y motivado (Art. 36 fracc. V LFPDPPP). Los resultados se presentarán <strong>única y exclusivamente de forma agregada</strong>, sin identificar a ningún participante.</p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 5 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <div class="section-title">Medidas de seguridad y temporalidad</div>
+    </div>
+    <table>
+      <tr><th>Tipo</th><th>Medida adoptada</th></tr>
+      <tr><td><strong>Administrativas</strong></td><td>Acceso restringido a la base de datos únicamente para los integrantes del equipo de investigación.</td></tr>
+      <tr><td><strong>Técnicas</strong></td><td>Almacenamiento en plataforma digital protegida por contraseña; anonimización previa al análisis estadístico.</td></tr>
+      <tr><td><strong>Físicas</strong></td><td>Formatos impresos (de existir) resguardados bajo llave y destruidos al concluir la investigación.</td></tr>
+      <tr><td><strong>Temporalidad</strong></td><td>Los datos se conservarán únicamente durante el período de análisis (2026). Al concluir, serán eliminados definitivamente conforme al Art. 10 LFPDPPP.</td></tr>
+    </table>
+  </div>
+
+  <!-- SECCIÓN 6 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <div class="section-title">Sus Derechos ARCO</div>
+    </div>
+    <p>Conforme a los artículos 21 al 34 de la LFPDPPP, usted tiene los siguientes derechos:</p>
+    <div class="arco-grid">
+      <div class="arco-card">
+        <div class="arco-letter">A</div>
+        <div class="arco-name">Acceso</div>
+        <div class="arco-desc">Conocer qué datos suyos tenemos y cómo los tratamos.</div>
+      </div>
+      <div class="arco-card">
+        <div class="arco-letter">R</div>
+        <div class="arco-name">Rectificación</div>
+        <div class="arco-desc">Corregir datos que sean inexactos o incompletos.</div>
+      </div>
+      <div class="arco-card">
+        <div class="arco-letter">C</div>
+        <div class="arco-name">Cancelación</div>
+        <div class="arco-desc">Solicitar la eliminación de sus datos de nuestra base.</div>
+      </div>
+      <div class="arco-card">
+        <div class="arco-letter">O</div>
+        <div class="arco-name">Oposición</div>
+        <div class="arco-desc">Oponerse al tratamiento de sus datos en cualquier momento.</div>
+      </div>
+    </div>
+    <div class="info-box">
+      <div class="ib-title">Cómo ejercer sus Derechos ARCO</div>
+      <p>Para ejercer cualquiera de los derechos ARCO, el titular podrá enviar una solicitud al responsable del estudio mediante los medios de contacto indicados en la encuesta. La solicitud deberá incluir:</p>
+      <ul>
+        <li>Nombre del titular</li>
+        <li>Descripción clara del derecho que desea ejercer</li>
+        <li>Medio de contacto para recibir respuesta</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 7 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <div class="section-title">Consentimiento</div>
+    </div>
+    <div class="consent-banner">
+      <h3>🔔 Consentimiento Tácito — Art. 7 LFPDPPP</h3>
+      <p>Al responder voluntariamente esta encuesta, usted manifiesta haber leído y aceptado el presente aviso de privacidad. Su participación es completamente voluntaria. Si NO está de acuerdo con los términos descritos, por favor NO continúe respondiendo.</p>
+    </div>
+    <p>No se recaban datos personales sensibles, por lo que no se requiere consentimiento expreso y por escrito (Art. 8 LFPDPPP). El consentimiento para las finalidades descritas es <strong>tácito</strong>: al avanzar en el cuestionario, se entiende que el titular lo ha otorgado.</p>
+  </div>
+
+  <!-- SECCIÓN 8 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">8</div>
+      <div class="section-title">Cambios al aviso de privacidad</div>
+    </div>
+    <p>Cualquier modificación al presente aviso de privacidad será comunicada a través de los medios donde se publique la encuesta o mediante los canales oficiales de comunicación de Fusion Studio MX.</p>
+  </div>
+
+
+</div>
+
+<footer>
+  <strong>Fusion Studio MX — Aviso de Privacidad</strong><br>
+  Investigación Estratégica de Mercados · Licenciatura en Mercadotecnia 2025–2026 · Versión 1.0 · Marzo 2026<br>
+  Elaborado conforme a la LFPDPPP (DOF 20-Mar-2025, última reforma 14-Nov-2025)
+</footer>
+
+</body>
+</html>
